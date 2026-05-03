@@ -1,0 +1,26 @@
+# Eclipse
+.classpath
+.project
+.settings/
+.metadata/
+.eclipse/
+
+# VS Code / IDEA
+.vscode/
+.idea/
+*.iml
+
+# Build output
+.gradle/
+build/
+bin/
+out/
+run/
+run-data/
+logs/
+
+# Local porting artifacts
+build-log.txt
+
+# Launcher files
+*.launch

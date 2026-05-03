@@ -1,0 +1,34 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="silentsdelight"
+version="${file.jarVersion}"
+displayName="Silent's Delight"
+authors="Scouter456"
+description='''Food based on the Deep Dark. Farmer's Delight addon. NeoForge 1.21.1 community port.'''
+
+[[mixins]]
+config="silentsdelight.mixins.json"
+
+[[dependencies.silentsdelight]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.silentsdelight]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1,1.22)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.silentsdelight]]
+    modId="farmersdelight"
+    type="required"
+    versionRange="[0,)"
+    ordering="AFTER"
+    side="BOTH"
